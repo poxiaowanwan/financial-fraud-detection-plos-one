@@ -1,0 +1,5 @@
+Partition,Years,Observations,Fraud_Positive
+train,2015-2021,31552,2789
+validation_calibration,2022,2769,276
+validation_threshold_selection,2022,2769,252
+OOT_test,2023-2024,11237,916
